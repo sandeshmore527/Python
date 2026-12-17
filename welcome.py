@@ -1,0 +1,10 @@
+name=input("Enter your name:-")
+city=input("Enter your city:-")
+print("=============================")
+print("       WELCOME TO PYKART     ")
+print("=============================")
+print("Hello",name,"from",city,"!")
+print("Shop by selection:")
+print("1.Mobiles\n2 Fashion\n3 Books\n4 Home")
+print("=============================")
+
