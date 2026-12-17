@@ -21,10 +21,7 @@ elif coupon_code == "NEW10" and coupon_code < 500:
     print("Coupon only applied for purchase more than 500 !")
 else:
     discount = 0
-print(final_amount)
-
-
-
+print(")Subtotal for this purchase: ", final_amount)
 
 print("Delivery details")
 
@@ -36,13 +33,15 @@ else:
     delivery = 40
     print("Delivery charges Rs.40 as applicable ")
 
-print(subtotal)
+print(final_amount)
 
 print(delivery)
 if quantity >= 3:
     print("Congratulations you got a free gift as you have purchased 3 products !")
 else:
     print("free gift = 0")
+
+print("Amount to pay : " , final_amount)
 
 
 
